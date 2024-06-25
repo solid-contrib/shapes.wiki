@@ -6,6 +6,8 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
 ## Learning Resources
 
 * [SHACL Playground](https://shacl.org/playground/)
+* [SHACL Play](https://shacl-play.sparna.fr/play/doc)
+* [RDF Playground](https://rdfplayground.dcc.uchile.cl/)
 
 ## Collaboration Channels
 * [Shapes Github Discussion](https://github.com/solid/shapes/discussions)
@@ -29,6 +31,8 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
     * {schema:provider} [@angelo-v](@angelo-v)
     * {schema:license} MIT
 
+## Generating Shapes
+
 ## Specifications
 
 * Data Shapes
@@ -45,6 +49,8 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
     * [shaclex Java Package](https://github.com/weso/shaclex)
 * SHACL -> SPARQL mapping
     * [rdfine](https://github.com/tpluscode/rdfine/blob/506271e7a448fb08f4b81304345975d6c901fa43/vocabularies/shacl/lib/SPARQLConstructExecutable.ts#L9) (probably ping @tpluscode to get more pointers / links)
+* Other:
+    * https://github.com/AKSW/ShacShifter
 
 ## Projects
 
@@ -65,4 +71,11 @@ Examples of software making use of shapes.
 ## Use Cases
 
 ## Events
+
+## Other lists of Shape tooling
+ * https://github.com/semantalytics/awesome-semantic-web?tab=readme-ov-file#shacl-implementations
+
+## Existing Shape catalogues
+ * https://shacl-play.sparna.fr/play/shapes-catalog
+
 
