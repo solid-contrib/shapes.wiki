@@ -17,6 +17,10 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
 * [LDO](https://ldo.js.org/)
     * {schema:provider} [@jaxoncreed](jaxoncreed)
     * {doap:platform} "Vanilla Typescript, React"
+* [SHACL Compact Syntax Parsers](https://w3c.github.io/shacl/shacl-compact-syntax/)
+    * https://www.npmjs.com/package/rdf-dereference-store
+    * https://www.npmjs.com/package/@jeswr/rdf-serialize-store
+    * https://www.npmjs.com/package/shaclc-parse
 
 ## Shapes
 * [Shape file for VCARD data in Solid](https://github.com/angelo-v/solid-contacts-spec/blob/main/shapes/contacts-shapes.ttl)
@@ -30,6 +34,7 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
 * Data Shapes
     * [Shex](https://shex.io/shex-semantics/index.html)
     * [SHACL](https://www.w3.org/TR/shacl/)
+        * [SHACL Compact Syntax](https://w3c.github.io/shacl/shacl-compact-syntax/)
 * Document Structures
     * [Shape Trees](https://shapetrees.org/TR/specification/)
 
@@ -49,6 +54,11 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
 
 ## Software Applications
 Examples of software making use of shapes.
+* Form Generation
+    * https://solidlabresearch.github.io/FormGenerator/
+    * https://github.com/danielbeeke/frm
+    * https://github.com/phochste/solidui2rdfform
+    * https://smessaert.be/blog/google-forms-but-the-solid-way/
 
 ## Vocabularies
 
