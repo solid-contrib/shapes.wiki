@@ -3,8 +3,6 @@ If possible, follow the pseudo markdown-RDF as shown and add predicate clauses a
 
 Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for ideas on how to represent shapes in a catalog of shapes.
 
-*Note: oar: stands for Organizations and Resources Ontology, something I will be proposing*
-
 ## Learning Resources
 
 * [SHACL Playground](https://shacl.org/playground/)
