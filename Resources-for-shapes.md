@@ -1,12 +1,7 @@
-# Shape Resources
-
 The following are resources for those creating Solid Shapes, please add and edit as you see fit.
 If possible, follow the pseudo markdown-RDF as shown and add predicate clauses as appropriate.
 
-Feedback on cataloging predicates encouraged.  Some things I am working on that I could use some help thinking about : 
-* other than the h2 headings (Learning Resources,etc.), are there other relevant categories of resources?
-* what is the minimum useful shape to point to each of these resources?
-* What is the minimum useful shape of a shape in a catalog of shapes?
+Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for ideas on how to represent shapes in a catalog of shapes.
 
 *Note: oar: stands for Organizations and Resources Ontology, something I will be proposing*
 
@@ -15,7 +10,7 @@ Feedback on cataloging predicates encouraged.  Some things I am working on that 
 * [SHACL Playground](https://shacl.org/playground/)
 
 ## Collaboration Channels
-
+* [Shapes Github Discussion](https://github.com/solid/shapes/discussions)
 * [Solid Chat](https://matrix.to/#/#solid_app-development)
 * [Solid Forum](https://forum.solidproject.org)
 
