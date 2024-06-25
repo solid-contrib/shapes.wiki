@@ -27,9 +27,19 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
 
 ## Specifications
 
-* [Shex](https://shex.io/shex-semantics/index.html)
-* [SHACL](https://www.w3.org/TR/shacl/)
-* [Shape Trees](https://shapetrees.org/TR/specification/)
+* Data Shapes
+    * [Shex](https://shex.io/shex-semantics/index.html)
+    * [SHACL](https://www.w3.org/TR/shacl/)
+* Document Structures
+    * [Shape Trees](https://shapetrees.org/TR/specification/)
+
+## Specification Interoperability
+
+* SHACL <-> ShEx mapping
+    * [shacl2shex npm package](https://www.npmjs.com/package/@jeswr/shacl2shex)
+    * [shaclex Java Package](https://github.com/weso/shaclex)
+* SHACL -> SPARQL mapping
+    * [rdfine](https://github.com/tpluscode/rdfine/blob/506271e7a448fb08f4b81304345975d6c901fa43/vocabularies/shacl/lib/SPARQLConstructExecutable.ts#L9) (probably ping @tpluscode to get more pointers / links)
 
 ## Projects
 
