@@ -66,6 +66,8 @@ Examples of software making use of shapes.
     * https://github.com/phochste/solidui2rdfform
     * https://smessaert.be/blog/google-forms-but-the-solid-way/
     * https://github.com/SolidLabResearch/FormViewer
+    * https://solidlabresearch.github.io/FormRenderer/
+    * https://smessie.github.io/Article-ESWC2024-DFDP/
 
 ## Vocabularies
 
