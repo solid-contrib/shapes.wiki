@@ -8,6 +8,10 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
 * [SHACL Playground](https://shacl.org/playground/)
 * [SHACL Play](https://shacl-play.sparna.fr/play/doc)
 * [RDF Playground](https://rdfplayground.dcc.uchile.cl/)
+* [SHACL Awesome List](https://github.com/semantalytics/awesome-semantic-web?tab=readme-ov-file#shacl-implementations)
+
+## Collections of Shapes
+* [Shapes Catalog](https://shacl-play.sparna.fr/play/shapes-catalog)
 
 ## Collaboration Channels
 * [Shapes Github Discussion](https://github.com/solid/shapes/discussions)
@@ -17,33 +21,10 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
 ## Programming Tools
 
 * [LDO](https://ldo.js.org/)
-    * {schema:provider} [@jaxoncreed](jaxoncreed)
-    * {doap:platform} "Vanilla Typescript, React"
-* [SHACL Compact Syntax Parsers](https://w3c.github.io/shacl/shacl-compact-syntax/)
+* SHACL Compact Syntax Parsers
     * https://www.npmjs.com/package/rdf-dereference-store
     * https://www.npmjs.com/package/@jeswr/rdf-serialize-store
     * https://www.npmjs.com/package/shaclc-parse
-
-## Shapes
-* [Shape file for VCARD data in Solid](https://github.com/angelo-v/solid-contacts-spec/blob/main/shapes/contacts-shapes.ttl)
-    * {oar:shapeTarget} vcard:AddressBook
-    * {doap:implements} [SHACL](https://www.w3.org/TR/shacl/)
-    * {schema:provider} [@angelo-v](@angelo-v)
-    * {schema:license} MIT
-
-## Generating Shapes
-
-## Specifications
-
-* Data Shapes
-    * [Shex](https://shex.io/shex-semantics/index.html)
-    * [SHACL](https://www.w3.org/TR/shacl/)
-        * [SHACL Compact Syntax](https://w3c.github.io/shacl/shacl-compact-syntax/)
-* Document Structures
-    * [Shape Trees](https://shapetrees.org/TR/specification/)
-
-## Specification Interoperability
-
 * SHACL <-> ShEx mapping
     * [shacl2shex npm package](https://www.npmjs.com/package/@jeswr/shacl2shex)
     * [shaclex Java Package](https://github.com/weso/shaclex)
@@ -51,6 +32,15 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
     * [rdfine](https://github.com/tpluscode/rdfine/blob/506271e7a448fb08f4b81304345975d6c901fa43/vocabularies/shacl/lib/SPARQLConstructExecutable.ts#L9) (probably ping @tpluscode to get more pointers / links)
 * Other:
     * https://github.com/AKSW/ShacShifter
+
+## Specifications
+
+* Data Shapes
+    * [Shex](https://shex.io/shex-semantics/index.html)
+    * [SHACL](https://www.w3.org/TR/shacl/)
+    * [SHACL Compact Syntax](https://w3c.github.io/shacl/shacl-compact-syntax/)
+* Document Structures
+    * [Shape Trees](https://shapetrees.org/TR/specification/)
 
 ## Projects
 
@@ -74,11 +64,4 @@ Examples of software making use of shapes.
 ## Use Cases
 
 ## Events
-
-## Other lists of Shape tooling
- * https://github.com/semantalytics/awesome-semantic-web?tab=readme-ov-file#shacl-implementations
-
-## Existing Shape catalogues
- * https://shacl-play.sparna.fr/play/shapes-catalog
-
 
