@@ -12,6 +12,8 @@ Please see [shape of a shape](https://github.com/solid/shapes/discussions/4) for
 
 ## Collections of Shapes
 * [Shapes Catalog](https://shacl-play.sparna.fr/play/shapes-catalog)
+* https://shaperepo.com/
+* https://github.com/vemonet/shapes-of-you
 
 ## Collaboration Channels
 * [Shapes Github Discussion](https://github.com/solid/shapes/discussions)
